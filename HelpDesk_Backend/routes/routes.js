@@ -15,9 +15,10 @@ export const createTicket = async (request,response)=>{
             createdAt:data.createdAt,
             updatedAt:data.updatedAt
         })
-        response.status(201).body({message:"success",data:data});
+        response.status(201).json({message:"success",data:ticket});
     } catch (error) {
-        response.status(400).body({message:"error",error:error.message})
+        console.error(error);
+        response.status(400).json({message:"error",error:error.message})
     }
 }
 
@@ -37,10 +38,14 @@ export const changeUpdatedAt = async(request,response)=>{
         const {id} = request.params;
         const {updatedAt} = request.body;
         const ticket = await Ticket.findById(id);
+        if(!ticket)
+            return response.status(404).json({message:"notfound"});
         ticket.updatedAt = updatedAt;
         await ticket.save();
+        
         return response.status(200).json({message:"success",ticket:ticket}); 
     } catch (error) {
+        console.error(error)
         return response.status(400).json({message:"error",error:error.message})
     }
 }

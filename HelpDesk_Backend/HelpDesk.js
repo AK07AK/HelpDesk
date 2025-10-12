@@ -1,21 +1,17 @@
 import app from "./index.js"
 
-import Ticket from "./models/Ticket.js";
-
+import { getAllTickets,changeUpdatedAt,createTicket } from "./routes/routes.js";
 
 app.get("/api/ticket/all",async (request,response)=>{
-    const data = await Ticket.find();
-    if(!data)
-        return response.status(404).json({message:"No tickets found"})
-    return response.status(200).json({message:"success",data:data})
-
+   getAllTickets(request,response);
 })
 app.post("/api/ticket/raise",async (request,response)=>{
-    const data = request.body;
-    if(!data)
-        return response.status(400).json({message:"Bad request"});
-        await Ticket.save();
-
+   createTicket(request,response);
 })
+
+app.patch("/api/ticket/update/:id",async (request,response)=> {
+    changeUpdatedAt(request,response);
+})
+
 
 app.listen(3000,()=>{console.log("listening on port 3000")})

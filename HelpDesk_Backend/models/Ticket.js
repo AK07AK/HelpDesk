@@ -21,13 +21,13 @@ const ticketSchema = new mongoose.Schema({
 
 
   createdBy: {
-    type: mongoose.Schema.Types.ObjectId,
+    type: String,
     ref: "User",   // Link to user schema
     required: true
   },
 
   assignedTo: {
-    type: mongoose.Schema.Types.ObjectId,
+    type: String,
     ref: "User"    // Who is handling the ticket
   },
 
