@@ -1,0 +1,34 @@
+{
+  "hash": "8cbfd698",
+  "configHash": "2080c45a",
+  "lockfileHash": "7f7e901c",
+  "browserHash": "d5b5e7ac",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "f86f1d33",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "684b60f1",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "97af50f1",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-MI5S4CBX": {
+      "file": "chunk-MI5S4CBX.js"
+    },
+    "chunk-RO37OISA": {
+      "file": "chunk-RO37OISA.js"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+
+/* Container Styles */
+.container {
+	max-width: 700px;
+	margin: 40px auto;
+	background: #fff;
+	border-radius: 16px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+	padding: 32px 24px 24px 24px;
+	font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Top Section */
+.top-container {
+	margin-bottom: 32px;
+}
+.top-container-elements {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.logged-username .name h3 {
+	margin: 0;
+	color: #2d3a4a;
+	font-size: 1.4rem;
+	font-weight: 600;
+}
+
+.ticket-count-container {
+	display: flex;
+	gap: 32px;
+}
+.ticket-count, .rfc-count {
+	background: #f5f7fa;
+	border-radius: 10px;
+	padding: 16px 24px;
+	text-align: center;
+	min-width: 120px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.ticket-count h3, .rfc-count h3 {
+	margin: 0 0 4px 0;
+	color: #1976d2;
+	font-size: 2rem;
+	font-weight: 700;
+}
+.ticket-count h4, .rfc-count h4 {
+	margin: 0;
+	color: #5a6a7a;
+	font-size: 1rem;
+	font-weight: 400;
+}
+
+/* Middle Section */
+.middle-container {
+	margin-bottom: 32px;
+}
+.middle-container-elements {
+	display: flex;
+	justify-content: center;
+}
+.buttons-container {
+	display: flex;
+	gap: 24px;
+}
+.raise-ticket-button, .raise-rfc-button {
+	display: flex;
+}
+.raiseTicket, .raiseRFC {
+	padding: 12px 32px;
+	border: none;
+	border-radius: 8px;
+	background: linear-gradient(90deg, #1976d2 60%, #42a5f5 100%);
+	color: #fff;
+	font-size: 1.1rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.2s, box-shadow 0.2s;
+	box-shadow: 0 2px 8px rgba(25, 118, 210, 0.08);
+}
+.raiseTicket:hover, .raiseRFC:hover {
+	background: linear-gradient(90deg, #1565c0 60%, #1976d2 100%);
+	box-shadow: 0 4px 16px rgba(25, 118, 210, 0.16);
+}
+
+/* Bottom Section (empty for now) */
+.bottom-container {
+	min-height: 60px;
+}
+
+@media (max-width: 800px) {
+	.container {
+		max-width: 98vw;
+		padding: 16px 4vw;
+	}
+	.top-container-elements, .ticket-count-container, .buttons-container {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 16px;
+	}
+	.ticket-count, .rfc-count {
+		min-width: 0;
+	}
+}
